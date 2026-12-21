@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RXPack — Catalogo Prodotti</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">RX<span>PACK</span></span>
+        <span class="brand-tagline">Soluzioni di Erogazione Farmaceutica</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Apri menu di navigazione" aria-expanded="false" aria-controls="nav-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Menu principale">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="index.html">1. Home Page</a></li>
+          <li><a class="nav-link active" href="prodotti.html" aria-current="page">2. Prodotti</a></li>
+          <li><a class="nav-link" href="assistente-ai.html">3. Applicazioni &amp; Assistente AI</a></li>
+          <li><a class="nav-link" href="contatti.html">4. Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="card hero-card">
+      <span class="badge">Pagina 2 — Catalogo Prodotti</span>
+      <h1>Linee di Prodotto per Erogazione Farmaceutica</h1>
+      <p class="lead-text">
+        Schede prodotto organizzate e facilmente consultabili con documentazione tecnica, intervalli di dosaggio e compatibilità con flaconi e sistemi di chiusura.
+      </p>
+    </section>
+
+    <section class="grid-3" aria-label="Categorie prodotto">
+      <article class="card product-card">
+        <div>
+          <span class="badge">Inalazione</span>
+          <h2>Valvole Dosatrici pMDI</h2>
+          <p class="muted-text">Camere di dosaggio da 25 µl a 100 µl compatibili con propellenti HFA-134a, HFA-227ea e nuove soluzioni a basso GWP.</p>
+        </div>
+        <button class="btn btn-outline" type="button" data-product="pmdi">Scheda Tecnica</button>
+      </article>
+
+      <article class="card product-card">
+        <div>
+          <span class="badge">Nasale</span>
+          <h2>Pompe Spray Nasali</h2>
+          <p class="muted-text">Attuatori ad alta precisione da 50 µl a 140 µl per somministrazione nasale locale o sistemica, anche senza conservanti.</p>
+        </div>
+        <button class="btn btn-outline" type="button" data-product="nasale">Scheda Tecnica</button>
+      </article>
+
+      <article class="card product-card">
+        <div>
+          <span class="badge">Orale e Topico</span>
+          <h2>Erogatori Orali e Dermici</h2>
+          <p class="muted-text">Pompe spray orali con sigillo di garanzia e applicatori topici dosati progettati per la massima ripetibilità della dose.</p>
+        </div>
+        <button class="btn btn-outline" type="button" data-product="orale">Scheda Tecnica</button>
+      </article>
+    </section>
+
+    <section class="grid-2" aria-label="Servizi aggiuntivi">
+      <article class="card">
+        <h2>Attuatori e Accessori Personalizzati</h2>
+        <p class="muted-text">Erogatori ergonomici, cappucci protettivi e componenti stampati su misura per esigenze specifiche di formulazione.</p>
+      </article>
+      <article class="card">
+        <h2>Documentazione Tecnica e Certificazioni</h2>
+        <p class="muted-text">Specifiche dimensionali, materiali a contatto con il farmaco e supporto regolatorio dedicato per ogni famiglia di prodotto.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modale Scheda Tecnica -->
+  <div id="spec-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="modal-badge" class="badge"></span>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Chiudi scheda tecnica">&times;</button>
+      </div>
+      <p id="modal-desc" class="muted-text"></p>
+      <ul id="modal-specs" class="spec-list"></ul>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="assistente-ai.html">Chiedi all'Assistente AI</a>
+        <a class="btn btn-outline" href="contatti.html">Richiedi Documentazione</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    RXPack S.r.l. — Pagina 2: Catalogo Prodotti
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

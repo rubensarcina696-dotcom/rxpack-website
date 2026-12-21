@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RXPack — Contatti e Richieste Commerciali</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">RX<span>PACK</span></span>
+        <span class="brand-tagline">Soluzioni di Erogazione Farmaceutica</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Apri menu di navigazione" aria-expanded="false" aria-controls="nav-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Menu principale">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="index.html">1. Home Page</a></li>
+          <li><a class="nav-link" href="prodotti.html">2. Prodotti</a></li>
+          <li><a class="nav-link" href="assistente-ai.html">3. Applicazioni &amp; Assistente AI</a></li>
+          <li><a class="nav-link active" href="contatti.html" aria-current="page">4. Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="card hero-card">
+      <span class="badge">Pagina 4 — Contatti e Richieste Commerciali</span>
+      <h1>Contatta RXPack</h1>
+      <p class="lead-text">
+        Entra in contatto con il nostro team commerciale e tecnico. Tutte le richieste vengono registrate direttamente nel CRM 4sales.
+      </p>
+    </section>
+
+    <section class="grid-2" aria-label="Informazioni e modulo di contatto">
+      <article class="card">
+        <h2>Sede Principale e Stabilimento</h2>
+        <p class="muted-text">
+          <strong>RXPack S.r.l.</strong><br>
+          Via per Dolzago, 42 — 23848 Oggiono (LC), Italia<br>
+          Telefono: +39 0341 577 111<br>
+          Email: <a href="mailto:info@rxpack.eu" style="color: var(--blue); text-decoration: underline;">info@rxpack.eu</a>
+        </p>
+
+        <hr class="contact-divider">
+
+        <h2>Supporto Commerciale Internazionale</h2>
+        <p class="muted-text">Assistenza dedicata per progetti farmaceutici, campionature tecniche e consulenza regolatoria.</p>
+      </article>
+
+      <article class="card">
+        <h2>Modulo di Richiesta Commerciale</h2>
+        <form id="contact-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="c-nome">Nome e cognome *</label>
+              <input id="c-nome" type="text" placeholder="Il tuo nome e cognome" required>
+            </div>
+            <div class="form-group">
+              <label for="c-azienda">Azienda *</label>
+              <input id="c-azienda" type="text" placeholder="Nome azienda" required>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email professionale *</label>
+              <input id="c-email" type="email" placeholder="nome@azienda.it" required>
+            </div>
+            <div class="form-group">
+              <label for="c-area">Area di interesse</label>
+              <input id="c-area" type="text" placeholder="Inalazione / Nasale / Orale">
+            </div>
+            <div class="form-group full">
+              <label for="c-msg">Messaggio</label>
+              <textarea id="c-msg" rows="4" placeholder="Descrivi brevemente le esigenze del tuo progetto..."></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Invia Richiesta al Team RXPack</button>
+          <div id="contact-status" class="status-banner" hidden></div>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    RXPack S.r.l. — Pagina 4: Contatti
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

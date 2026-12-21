@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RXPack — Aree Applicative &amp; Assistente AI</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">RX<span>PACK</span></span>
+        <span class="brand-tagline">Soluzioni di Erogazione Farmaceutica</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Apri menu di navigazione" aria-expanded="false" aria-controls="nav-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Menu principale">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="index.html">1. Home Page</a></li>
+          <li><a class="nav-link" href="prodotti.html">2. Prodotti</a></li>
+          <li><a class="nav-link active" href="assistente-ai.html" aria-current="page">3. Applicazioni &amp; Assistente AI</a></li>
+          <li><a class="nav-link" href="contatti.html">4. Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="card hero-card">
+      <span class="badge">Pagina 3 — Aree Applicative &amp; Assistente AI</span>
+      <h1>Aree Terapeutiche e Assistente Tecnico AI</h1>
+      <p class="lead-text">
+        Scopri le aree applicative RXPack oppure compila il modulo qui sotto per attivare la chat con l'Assistente AI e consultare la documentazione tecnica approvata.
+      </p>
+    </section>
+
+    <section class="grid-2" aria-label="Aree terapeutiche">
+      <article class="card">
+        <h2>Respiratorio e Inalazione</h2>
+        <p class="muted-text">Terapie per asma, BPCO e somministrazione polmonare con elevata uniformità di dose.</p>
+      </article>
+      <article class="card">
+        <h2>Erogazione Nasale e SNC</h2>
+        <p class="muted-text">Rinite allergica, farmaci d'emergenza a rapido assorbimento e formulazioni nasali senza conservanti.</p>
+      </article>
+    </section>
+
+    <section class="ai-panel" aria-label="Assistente Tecnico AI RXPack">
+      <div class="ai-header">
+        <div>
+          <h2>Assistente Tecnico AI RXPack</h2>
+          <p>Base di conoscenza tecnica verificata • Integrato con CRM 4sales</p>
+        </div>
+        <span class="badge badge-light">WCAG 2.2 AA &amp; OWASP</span>
+      </div>
+
+      <div class="ai-body">
+        <h3>Passaggio 1 — Inserisci i tuoi dati per attivare la chat con l'AI</h3>
+        <p class="muted-text">I dati richiesti creano o aggiornano automaticamente la scheda azienda e referente su 4sales.</p>
+
+        <form id="ai-lead-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="ai-nome">Nome e cognome *</label>
+              <input id="ai-nome" type="text" placeholder="es. Marco Bianchi" required>
+            </div>
+            <div class="form-group">
+              <label for="ai-azienda">Azienda *</label>
+              <input id="ai-azienda" type="text" placeholder="es. PharmaLab S.p.A." required>
+            </div>
+            <div class="form-group">
+              <label for="ai-provincia">Provincia / Stato *</label>
+              <input id="ai-provincia" type="text" placeholder="es. Italia" required>
+            </div>
+            <div class="form-group">
+              <label for="ai-email">Indirizzo email professionale *</label>
+              <input id="ai-email" type="email" placeholder="nome@azienda.it" required>
+            </div>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" required checked>
+            <span>Dichiaro di aver preso visione dell'informativa sulla privacy (obbligatorio) *</span>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox">
+            <span>Acconsento all'invio di comunicazioni promozionali da RXPack (facoltativo)</span>
+          </label>
+
+          <div class="btn-group">
+            <button class="btn btn-primary" type="submit">Attiva e Avvia la Chat AI</button>
+          </div>
+          <div id="lead-status" class="status-banner" hidden></div>
+        </form>
+
+        <hr class="step-divider">
+
+        <h3>Passaggio 2 — Chat con l'Assistente AI</h3>
+        <div id="ai-chat-window" class="chat-window" aria-live="polite">
+          <div class="chat-bubble chat-user">
+            Stiamo sviluppando un nuovo spray nasale senza conservanti e cerchiamo una pompa da 100 µl.
+          </div>
+          <div class="chat-bubble chat-bot">
+            <strong>Assistente AI RXPack:</strong> In base alla documentazione tecnica approvata RXPack, la pompa nasale <strong>NP-100 Preservative-Free</strong> eroga 100 µl per attivazione con barriera microbiologica integrata.
+            <em>Per valutare la soluzione più adatta alle esigenze del suo progetto, desidera essere messo in contatto con un nostro specialista?</em>
+          </div>
+        </div>
+
+        <form id="ai-chat-form" class="chat-input-row">
+          <input id="ai-chat-input" type="text" placeholder="Scrivi qui la tua domanda tecnica sui prodotti RXPack..." aria-label="Domanda per l'assistente AI">
+          <button class="btn btn-primary" type="submit">Invia</button>
+        </form>
+
+        <div id="crm-summary-banner" class="status-banner">
+          <strong>Sintesi Automatica 4sales:</strong> Lead azienda creato (Provenienza: Assistente AI) • Interesse: Spray Nasale 100 µl • Attività di follow-up commerciale creata.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    RXPack S.r.l. — Pagina 3: Aree Applicative &amp; Assistente AI
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
